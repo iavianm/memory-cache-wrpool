@@ -1,6 +1,6 @@
-# memory_cache_wrpool
+# memory-cache-wrpool
 
-[![CI](https://github.com/iavianm/memory_cache_wrpool/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iavianm/memory_cache_wrpool/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/iavianm/memory-cache-wrpool/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iavianm/memory-cache-wrpool/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [English](#english) | [Русский](#русский)
 
@@ -39,7 +39,7 @@ their own.
 ### Installation
 
 ```bash
-go get github.com/iavianm/memory_cache_wrpool
+go get github.com/iavianm/memory-cache-wrpool
 ```
 
 ### Usage
@@ -52,9 +52,9 @@ import (
 	"fmt"
 	"time"
 
-	wrpool "github.com/iavianm/memory_cache_wrpool"
-	"github.com/iavianm/memory_cache_wrpool/cache"
-	"github.com/iavianm/memory_cache_wrpool/workerpool"
+	wrpool "github.com/iavianm/memory-cache-wrpool"
+	"github.com/iavianm/memory-cache-wrpool/cache"
+	"github.com/iavianm/memory-cache-wrpool/workerpool"
 )
 
 func main() {
@@ -197,7 +197,7 @@ user, err := exec.Do(ctx, "user:42", func(ctx context.Context) (User, error) {
 ### Установка
 
 ```bash
-go get github.com/iavianm/memory_cache_wrpool
+go get github.com/iavianm/memory-cache-wrpool
 ```
 
 ### Пример использования
@@ -210,9 +210,9 @@ import (
 	"fmt"
 	"time"
 
-	wrpool "github.com/iavianm/memory_cache_wrpool"
-	"github.com/iavianm/memory_cache_wrpool/cache"
-	"github.com/iavianm/memory_cache_wrpool/workerpool"
+	wrpool "github.com/iavianm/memory-cache-wrpool"
+	"github.com/iavianm/memory-cache-wrpool/cache"
+	"github.com/iavianm/memory-cache-wrpool/workerpool"
 )
 
 func main() {

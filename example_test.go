@@ -7,9 +7,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	wrpool "github.com/iavianm/memory_cache_wrpool"
-	"github.com/iavianm/memory_cache_wrpool/cache"
-	"github.com/iavianm/memory_cache_wrpool/workerpool"
+	wrpool "github.com/iavianm/memory-cache-wrpool"
+	"github.com/iavianm/memory-cache-wrpool/cache"
+	"github.com/iavianm/memory-cache-wrpool/workerpool"
 )
 
 func Example() {

@@ -4,8 +4,8 @@ import (
 	"context"
 	"sync"
 
-	"github.com/iavianm/memory_cache_wrpool/cache"
-	"github.com/iavianm/memory_cache_wrpool/workerpool"
+	"github.com/iavianm/memory-cache-wrpool/cache"
+	"github.com/iavianm/memory-cache-wrpool/workerpool"
 )
 
 type call[T any] struct {
