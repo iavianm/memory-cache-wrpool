@@ -1,5 +1,7 @@
 # memory_cache_wrpool
 
+[![CI](https://github.com/iavianm/memory_cache_wrpool/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iavianm/memory_cache_wrpool/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 [English](#english) | [Русский](#русский)
 
 ---
